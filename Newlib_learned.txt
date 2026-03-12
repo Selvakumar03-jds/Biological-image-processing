@@ -1,0 +1,61 @@
+PROJECT 2
+Microscopic Image Processing (Biogranulation Project)
+
+Libraries learned:
+
+NumPy
+OpenCV
+Matplotlib
+
+Functions used:
+
+cv2.imread()
+Loads an image.
+
+Syntax:
+cv2.imread("filename")
+
+cv2.cvtColor()
+Converts color formats.
+
+Syntax:
+cv2.cvtColor(image, conversion_type)
+
+Example:
+cv2.COLOR_BGR2GRAY
+
+np.diff()
+Calculates difference between adjacent pixels.
+
+Syntax:
+np.diff(array, axis)
+
+np.sqrt()
+Computes square root.
+
+Syntax:
+np.sqrt(array)
+
+plt.figure()
+Creates a new figure window.
+
+Syntax:
+plt.figure(figsize=(width,height))
+
+plt.subplot()
+Creates multiple plots in one figure.
+
+Syntax:
+plt.subplot(rows, columns, index)
+
+plt.imshow()
+Displays an image.
+
+Syntax:
+plt.imshow(image)
+
+plt.axis("off")
+Removes axis from plot.
+
+plt.show()
+Displays the final plot window.
